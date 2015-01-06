@@ -1,1 +1,1 @@
-Welcome to the jedis-x wiki!
+[[技术实现总结|技术实现总结]]<br>
